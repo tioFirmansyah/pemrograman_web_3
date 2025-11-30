@@ -1,0 +1,10 @@
+<!-- Template untuk Status Badge Component -->
+<script type="text/x-template" id="tpl-status-badge">
+    <div class="tooltip-container">
+        <span :class="['status-badge', statusClass]">
+            <span v-html="statusIcon"></span>
+            {{ statusText }}
+        </span>
+        <div class="tooltip-content" v-html="catatan"></div>
+    </div>
+</script>

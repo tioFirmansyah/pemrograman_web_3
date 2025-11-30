@@ -1,0 +1,16 @@
+<!-- Template untuk App Modal Component -->
+<script type="text/x-template" id="tpl-modal">
+    <div class="modal-overlay" @click.self="$emit('close')">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">{{ title }}</h3>
+                <button class="modal-close" @click="$emit('close')" title="Tutup">
+                    &times;
+                </button>
+            </div>
+            <div class="modal-body">
+                <slot></slot>
+            </div>
+        </div>
+    </div>
+</script>
